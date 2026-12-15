@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: bsides-algiers-ctf
+name: BSidesAlgiers
+country: DZ
+organizer:
+  name: Sudo_root
+  website: null
+website: https://bsides-algiers-2k25.shellmates.club/
+description: BSidesAlgiers is a capture-the-flag competition organised by Sudo_root. The archive contains 3 edition(s), from 2020 to 2025.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/527/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1220
+  url: https://ctftime.org/event/1220/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1950
+  url: https://ctftime.org/event/1950/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2962
+  url: https://ctftime.org/event/2962/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesAlgiers
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

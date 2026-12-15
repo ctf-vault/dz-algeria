@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: bsides-algiers-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: '2025'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2025-12-18'
+  end: '2025-12-20'
+statistics:
+  challenge_count: 25
+  participant_count: 156
+references:
+- title: CTFtime event 2962
+  url: https://ctftime.org/event/2962/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesAlgiers/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

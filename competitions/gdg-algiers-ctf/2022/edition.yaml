@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: gdg-algiers-ctf-2022
+competition_id: gdg-algiers-ctf
+year: 2022
+name: GDGAlgiers 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-10-07'
+  end: '2022-10-09'
+statistics:
+  participant_count: 86
+  challenge_count: null
+references:
+- title: CTFtime event 1745
+  url: https://ctftime.org/event/1745/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GDGAlgiers/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
