@@ -5,36 +5,36 @@
         {
           "divisions": [],
           "name": "BSidesAlgiers 2020",
-          "path": "competitions/bsides-algiers/2020",
+          "path": "competitions/bsides-algiers-ctf/2020",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "bsides-algiers-2020-qualification-uncategorized-001",
+                  "id": "bsides-algiers-ctf-2020-qualification-uncategorized-001",
                   "name": "ARM32",
-                  "path": "competitions/bsides-algiers/2020/rounds/qualification/uncategorized/001-arm32",
+                  "path": "competitions/bsides-algiers-ctf/2020/rounds/qualification/uncategorized/001-arm32",
                   "slug": "001-arm32"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "bsides-algiers-2020-qualification-uncategorized-002",
+                  "id": "bsides-algiers-ctf-2020-qualification-uncategorized-002",
                   "name": "Pizza_Delivery_Service",
-                  "path": "competitions/bsides-algiers/2020/rounds/qualification/uncategorized/002-pizza-delivery-service",
+                  "path": "competitions/bsides-algiers-ctf/2020/rounds/qualification/uncategorized/002-pizza-delivery-service",
                   "slug": "002-pizza-delivery-service"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "bsides-algiers-2020-qualification-uncategorized-003",
+                  "id": "bsides-algiers-ctf-2020-qualification-uncategorized-003",
                   "name": "Welcome_Pwn3R",
-                  "path": "competitions/bsides-algiers/2020/rounds/qualification/uncategorized/003-welcome-pwn3r",
+                  "path": "competitions/bsides-algiers-ctf/2020/rounds/qualification/uncategorized/003-welcome-pwn3r",
                   "slug": "003-welcome-pwn3r"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/bsides-algiers/2020/rounds/qualification"
+              "path": "competitions/bsides-algiers-ctf/2020/rounds/qualification"
             }
           ],
           "year": 2020
@@ -42,106 +42,106 @@
         {
           "divisions": [],
           "name": "BSidesAlgiers 2023",
-          "path": "competitions/bsides-algiers/2023",
+          "path": "competitions/bsides-algiers-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "bsides-algiers-2023-main-crypto-001",
+                  "id": "bsides-algiers-ctf-2023-main-crypto-001",
                   "name": "CTGrrr",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/crypto/001-ctgrrr",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/crypto/001-ctgrrr",
                   "slug": "001-ctgrrr"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsides-algiers-2023-main-crypto-002",
+                  "id": "bsides-algiers-ctf-2023-main-crypto-002",
                   "name": "SRNG",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/crypto/002-srng",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/crypto/002-srng",
                   "slug": "002-srng"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsides-algiers-2023-main-pwn-001",
+                  "id": "bsides-algiers-ctf-2023-main-pwn-001",
                   "name": "Champions_Heap",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/pwn/001-champions-heap",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/pwn/001-champions-heap",
                   "slug": "001-champions-heap"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsides-algiers-2023-main-pwn-002",
+                  "id": "bsides-algiers-ctf-2023-main-pwn-002",
                   "name": "Junior_Pwner",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/pwn/002-junior-pwner",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/pwn/002-junior-pwner",
                   "slug": "002-junior-pwner"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsides-algiers-2023-main-pwn-003",
+                  "id": "bsides-algiers-ctf-2023-main-pwn-003",
                   "name": "Just_Pwnme",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/pwn/003-just-pwnme",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/pwn/003-just-pwnme",
                   "slug": "003-just-pwnme"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsides-algiers-2023-main-pwn-004",
+                  "id": "bsides-algiers-ctf-2023-main-pwn-004",
                   "name": "SYS_ROP",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/pwn/004-sys-rop",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/pwn/004-sys-rop",
                   "slug": "004-sys-rop"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsides-algiers-2023-main-pwn-005",
+                  "id": "bsides-algiers-ctf-2023-main-pwn-005",
                   "name": "Unaligned",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/pwn/005-unaligned",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/pwn/005-unaligned",
                   "slug": "005-unaligned"
                 },
                 {
                   "category": "rev",
-                  "id": "bsides-algiers-2023-main-rev-001",
+                  "id": "bsides-algiers-ctf-2023-main-rev-001",
                   "name": "CryptoCrack",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/rev/001-cryptocrack",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/rev/001-cryptocrack",
                   "slug": "001-cryptocrack"
                 },
                 {
                   "category": "rev",
-                  "id": "bsides-algiers-2023-main-rev-002",
+                  "id": "bsides-algiers-ctf-2023-main-rev-002",
                   "name": "Flagapp",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/rev/002-flagapp",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/rev/002-flagapp",
                   "slug": "002-flagapp"
                 },
                 {
                   "category": "rev",
-                  "id": "bsides-algiers-2023-main-rev-003",
+                  "id": "bsides-algiers-ctf-2023-main-rev-003",
                   "name": "RaN0dmWaR3",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/rev/003-ran0dmwar3",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/rev/003-ran0dmwar3",
                   "slug": "003-ran0dmwar3"
                 },
                 {
                   "category": "rev",
-                  "id": "bsides-algiers-2023-main-rev-004",
+                  "id": "bsides-algiers-ctf-2023-main-rev-004",
                   "name": "mArShaL",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/rev/004-marshal",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/rev/004-marshal",
                   "slug": "004-marshal"
                 },
                 {
                   "category": "web",
-                  "id": "bsides-algiers-2023-main-web-001",
+                  "id": "bsides-algiers-ctf-2023-main-web-001",
                   "name": "Cash",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/web/001-cash",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/web/001-cash",
                   "slug": "001-cash"
                 },
                 {
                   "category": "web",
-                  "id": "bsides-algiers-2023-main-web-002",
+                  "id": "bsides-algiers-ctf-2023-main-web-002",
                   "name": "Flags_Shop",
-                  "path": "competitions/bsides-algiers/2023/rounds/main/web/002-flags-shop",
+                  "path": "competitions/bsides-algiers-ctf/2023/rounds/main/web/002-flags-shop",
                   "slug": "002-flags-shop"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bsides-algiers/2023/rounds/main"
+              "path": "competitions/bsides-algiers-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
@@ -149,198 +149,198 @@
         {
           "divisions": [],
           "name": "BSidesAlgiers 2025",
-          "path": "competitions/bsides-algiers/2025",
+          "path": "competitions/bsides-algiers-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "bsides-algiers-2025-main-blockchain-001",
+                  "id": "bsides-algiers-ctf-2025-main-blockchain-001",
                   "name": "BSides_Only_invited_party",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/blockchain/001-bsides-only-invited-party",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/blockchain/001-bsides-only-invited-party",
                   "slug": "001-bsides-only-invited-party"
                 },
                 {
                   "category": "blockchain",
-                  "id": "bsides-algiers-2025-main-blockchain-002",
+                  "id": "bsides-algiers-ctf-2025-main-blockchain-002",
                   "name": "BSides_Only_invited_party_REVENGE",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/blockchain/002-bsides-only-invited-party-revenge",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/blockchain/002-bsides-only-invited-party-revenge",
                   "slug": "002-bsides-only-invited-party-revenge"
                 },
                 {
                   "category": "blockchain",
-                  "id": "bsides-algiers-2025-main-blockchain-003",
+                  "id": "bsides-algiers-ctf-2025-main-blockchain-003",
                   "name": "Snitchh",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/blockchain/003-snitchh",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/blockchain/003-snitchh",
                   "slug": "003-snitchh"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsides-algiers-2025-main-crypto-001",
+                  "id": "bsides-algiers-ctf-2025-main-crypto-001",
                   "name": "Deja_Vu",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/crypto/001-deja-vu",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/crypto/001-deja-vu",
                   "slug": "001-deja-vu"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsides-algiers-2025-main-crypto-002",
+                  "id": "bsides-algiers-ctf-2025-main-crypto-002",
                   "name": "Genie",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/crypto/002-genie",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/crypto/002-genie",
                   "slug": "002-genie"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsides-algiers-2025-main-crypto-003",
+                  "id": "bsides-algiers-ctf-2025-main-crypto-003",
                   "name": "MyHalf",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/crypto/003-myhalf",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/crypto/003-myhalf",
                   "slug": "003-myhalf"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsides-algiers-2025-main-crypto-004",
+                  "id": "bsides-algiers-ctf-2025-main-crypto-004",
                   "name": "Quantum_Interference",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/crypto/004-quantum-interference",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/crypto/004-quantum-interference",
                   "slug": "004-quantum-interference"
                 },
                 {
                   "category": "crypto",
-                  "id": "bsides-algiers-2025-main-crypto-005",
+                  "id": "bsides-algiers-ctf-2025-main-crypto-005",
                   "name": "Very_Cool_Cryptosystem",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/crypto/005-very-cool-cryptosystem",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/crypto/005-very-cool-cryptosystem",
                   "slug": "005-very-cool-cryptosystem"
                 },
                 {
                   "category": "forensics",
-                  "id": "bsides-algiers-2025-main-forensics-001",
+                  "id": "bsides-algiers-ctf-2025-main-forensics-001",
                   "name": "Excavator",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/forensics/001-excavator",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/forensics/001-excavator",
                   "slug": "001-excavator"
                 },
                 {
                   "category": "forensics",
-                  "id": "bsides-algiers-2025-main-forensics-002",
+                  "id": "bsides-algiers-ctf-2025-main-forensics-002",
                   "name": "HBH",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/forensics/002-hbh",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/forensics/002-hbh",
                   "slug": "002-hbh"
                 },
                 {
                   "category": "forensics",
-                  "id": "bsides-algiers-2025-main-forensics-003",
+                  "id": "bsides-algiers-ctf-2025-main-forensics-003",
                   "name": "Hart",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/forensics/003-hart",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/forensics/003-hart",
                   "slug": "003-hart"
                 },
                 {
                   "category": "forensics",
-                  "id": "bsides-algiers-2025-main-forensics-004",
+                  "id": "bsides-algiers-ctf-2025-main-forensics-004",
                   "name": "Laurels",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/forensics/004-laurels",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/forensics/004-laurels",
                   "slug": "004-laurels"
                 },
                 {
                   "category": "forensics",
-                  "id": "bsides-algiers-2025-main-forensics-005",
+                  "id": "bsides-algiers-ctf-2025-main-forensics-005",
                   "name": "Package_Delivery",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/forensics/005-package-delivery",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/forensics/005-package-delivery",
                   "slug": "005-package-delivery"
                 },
                 {
                   "category": "forensics",
-                  "id": "bsides-algiers-2025-main-forensics-006",
+                  "id": "bsides-algiers-ctf-2025-main-forensics-006",
                   "name": "Poor_Yooz",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/forensics/006-poor-yooz",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/forensics/006-poor-yooz",
                   "slug": "006-poor-yooz"
                 },
                 {
                   "category": "hardware",
-                  "id": "bsides-algiers-2025-main-hardware-001",
+                  "id": "bsides-algiers-ctf-2025-main-hardware-001",
                   "name": "Bus_to_the_flag_1",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/hardware/001-bus-to-the-flag-1",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/hardware/001-bus-to-the-flag-1",
                   "slug": "001-bus-to-the-flag-1"
                 },
                 {
                   "category": "hardware",
-                  "id": "bsides-algiers-2025-main-hardware-002",
+                  "id": "bsides-algiers-ctf-2025-main-hardware-002",
                   "name": "Bus_to_the_flag_2",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/hardware/002-bus-to-the-flag-2",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/hardware/002-bus-to-the-flag-2",
                   "slug": "002-bus-to-the-flag-2"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsides-algiers-2025-main-pwn-001",
+                  "id": "bsides-algiers-ctf-2025-main-pwn-001",
                   "name": "Peak4b00",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/pwn/001-peak4b00",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/pwn/001-peak4b00",
                   "slug": "001-peak4b00"
                 },
                 {
                   "category": "pwn",
-                  "id": "bsides-algiers-2025-main-pwn-002",
+                  "id": "bsides-algiers-ctf-2025-main-pwn-002",
                   "name": "js",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/pwn/002-js",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/pwn/002-js",
                   "slug": "002-js"
                 },
                 {
                   "category": "rev",
-                  "id": "bsides-algiers-2025-main-rev-001",
+                  "id": "bsides-algiers-ctf-2025-main-rev-001",
                   "name": "cosmos",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/rev/001-cosmos",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/rev/001-cosmos",
                   "slug": "001-cosmos"
                 },
                 {
                   "category": "rev",
-                  "id": "bsides-algiers-2025-main-rev-002",
+                  "id": "bsides-algiers-ctf-2025-main-rev-002",
                   "name": "matrix",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/rev/002-matrix",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/rev/002-matrix",
                   "slug": "002-matrix"
                 },
                 {
                   "category": "rev",
-                  "id": "bsides-algiers-2025-main-rev-003",
+                  "id": "bsides-algiers-ctf-2025-main-rev-003",
                   "name": "perspective",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/rev/003-perspective",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/rev/003-perspective",
                   "slug": "003-perspective"
                 },
                 {
                   "category": "web",
-                  "id": "bsides-algiers-2025-main-web-001",
+                  "id": "bsides-algiers-ctf-2025-main-web-001",
                   "name": "Expensive_Shop",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/web/001-expensive-shop",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/web/001-expensive-shop",
                   "slug": "001-expensive-shop"
                 },
                 {
                   "category": "web",
-                  "id": "bsides-algiers-2025-main-web-002",
+                  "id": "bsides-algiers-ctf-2025-main-web-002",
                   "name": "Regection",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/web/002-regection",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/web/002-regection",
                   "slug": "002-regection"
                 },
                 {
                   "category": "web",
-                  "id": "bsides-algiers-2025-main-web-003",
+                  "id": "bsides-algiers-ctf-2025-main-web-003",
                   "name": "expect",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/web/003-expect",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/web/003-expect",
                   "slug": "003-expect"
                 },
                 {
                   "category": "web",
-                  "id": "bsides-algiers-2025-main-web-004",
+                  "id": "bsides-algiers-ctf-2025-main-web-004",
                   "name": "library_vault",
-                  "path": "competitions/bsides-algiers/2025/rounds/main/web/004-library-vault",
+                  "path": "competitions/bsides-algiers-ctf/2025/rounds/main/web/004-library-vault",
                   "slug": "004-library-vault"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bsides-algiers/2025/rounds/main"
+              "path": "competitions/bsides-algiers-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "bsides-algiers",
+      "id": "bsides-algiers-ctf",
       "name": "BSidesAlgiers",
-      "path": "competitions/bsides-algiers"
+      "path": "competitions/bsides-algiers-ctf"
     },
     {
       "editions": [
